@@ -4,6 +4,23 @@ Aprende paso a paso con diagnóstico inicial, lecciones cortas, ejercicios inter
 
 Funciona **100 % en local** con una base de datos SQLite.
 
+## Capturas
+
+<p align="center"><img src="docs/capturas/inicio.png" alt="Catálogo de rutas de aprendizaje con el progreso" width="820"></p>
+
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="docs/capturas/curso.png" alt="Camino de lecciones del curso de CSS"><br><sub><b>Curso</b></sub></td>
+    <td align="center" width="50%"><img src="docs/capturas/ejercicio.png" alt="Pregunta de JavaScript con cuatro opciones"><br><sub><b>Ejercicio</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><img src="docs/capturas/roadmap.png" alt="Calendario con las etapas completadas y planificadas"><br><sub><b>Roadmap mensual</b></sub></td>
+    <td align="center" width="50%"><img src="docs/capturas/perfil.png" alt="Racha, XP y lecciones completadas"><br><sub><b>Perfil</b></sub></td>
+  </tr>
+</table>
+
+Capturas de la app con un perfil de ejemplo.
+
 ## Arrancar
 
 Necesitas **Node.js 22.13 o superior** (usa el SQLite integrado `node:sqlite`, sin compilar nada).
